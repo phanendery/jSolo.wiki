@@ -23,17 +23,17 @@
 
 ## Implementation Timeline
 
-   ### Day 1
+### Day 1
 - [ ] Finished gathering all the data for the goals(player, goal info)
-   ### Day 2
+### Day 2
 - [ ] Finished compiling all the clips for each goal 
 - [ ] D3 Readings and starting basic set up of project
-   ### Day 3
+### Day 3
 - [ ] Rendering the soccer field
 - [ ] Hovering icons working
-   ### Day 4
+### Day 4
 - [ ] Connecting the icons and the compiled data
-   ### Day 5
+### Day 5
 - [ ] Adding filter option for the data
 ## Bonus Features
    * Add more players from different leagues
